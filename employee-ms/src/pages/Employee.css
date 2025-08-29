@@ -1,0 +1,128 @@
+/* ===== Employees Page Styling ===== */
+.employees-container {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.employees-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.employees-header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+}
+
+.add-btn {
+  background-color: #009688;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #00796b;
+}
+
+.search-input {
+  width: 280px;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* ===== Employee Table ===== */
+.employees-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.employees-table th,
+.employees-table td {
+  border: 1px solid #eee;
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.employees-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #555;
+}
+
+.employees-table tbody tr:hover {
+  background-color: #f5f5f5;
+  transition: 0.2s;
+}
+
+/* ===== Action Buttons ===== */
+.view-btn,
+.edit-btn,
+.salary-btn,
+.leave-btn {
+  border: none;
+  padding: 6px 12px;
+  margin: 2px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.view-btn {
+  background-color: #2196f3;
+  color: white;
+}
+.view-btn:hover {
+  background-color: #1976d2;
+}
+
+.edit-btn {
+  background-color: #4caf50;
+  color: white;
+}
+.edit-btn:hover {
+  background-color: #388e3c;
+}
+
+.salary-btn {
+  background-color: #fbc02d;
+  color: white;
+}
+.salary-btn:hover {
+  background-color: #f9a825;
+}
+
+.leave-btn {
+  background-color: #f44336;
+  color: white;
+}
+.leave-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* ===== Pagination ===== */
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 15px;
+  color: #666;
+  font-size: 14px;
+}

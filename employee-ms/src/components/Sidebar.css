@@ -1,0 +1,111 @@
+/* Sidebar Base */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: #1f2937;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  transition: width 0.3s ease-in-out;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.sidebar.closed {
+  width: 70px; /* compact */
+}
+
+.sidebar.open {
+  width: 240px;
+}
+
+/* Sidebar Header */
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #374151;
+}
+
+.brand {
+  font-size: 18px;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+/* Toggle Button */
+.menu-toggle {
+  background: #2563eb;
+  border: none;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.menu-toggle:hover {
+  background: #1d4ed8;
+}
+
+/* Nav Links */
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  color: #f3f4f6;
+  text-decoration: none;
+  font-size: 15px;
+  transition: background 0.2s ease;
+  border-radius: 6px;
+}
+
+.nav-item:hover {
+  background: #374151;
+}
+
+.nav-item.active {
+  background: #2563eb;
+  color: #fff;
+}
+
+/* Icon */
+.icon {
+  font-size: 18px;
+  min-width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hide text when closed */
+.sidebar.closed .label {
+  display: none;
+}
+
+/* Tooltip when sidebar is closed */
+.sidebar.closed .icon[title]:hover::after {
+  content: attr(title);
+  position: absolute;
+  left: 70px;
+  background: #111827;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+  font-size: 13px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  z-index: 1200;
+}
